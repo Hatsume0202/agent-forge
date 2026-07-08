@@ -1,0 +1,73 @@
+.qs-section {
+  margin-bottom: 3rem;
+}
+
+.qs-section h3 {
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+}
+
+.qs-section p {
+  color: var(--text-secondary);
+  margin-bottom: 0.75rem;
+  line-height: 1.7;
+}
+
+.qs-section > :first-child {
+  margin-top: 0;
+}
+
+.qs-section > p + .code-block,
+.qs-section > p + .qs-tabs {
+  margin-top: 1rem;
+}
+
+.qs-tabs {
+  display: flex;
+  flex-direction: column;
+}
+
+.qs-tab-buttons {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.qs-tab-btn {
+  padding: 0.6rem 1.2rem;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+.qs-tab-btn:hover {
+  color: var(--text-secondary);
+}
+
+.qs-tab-btn.active {
+  color: var(--accent-cyan);
+  border-bottom-color: var(--accent-cyan);
+}
+
+.qs-tab-content {
+  margin-top: 0;
+}
+
+.qs-next-list {
+  list-style: none;
+  padding: 0;
+}
+
+.qs-next-list li {
+  padding: 0.5rem 0;
+  color: var(--text-secondary);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.qs-next-list li:last-child {
+  border-bottom: none;
+}

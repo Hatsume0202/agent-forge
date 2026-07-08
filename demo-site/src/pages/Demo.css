@@ -1,0 +1,236 @@
+.demo-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+/* Left panel */
+.demo-left {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.demo-selector h4 {
+  margin-bottom: 0.75rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.demo-examples {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.demo-example-btn {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.85rem 1rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  color: var(--text-primary);
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s;
+  width: 100%;
+}
+
+.demo-example-btn:hover {
+  border-color: var(--accent-cyan);
+  background: var(--bg-card-hover);
+}
+
+.demo-example-btn.active {
+  border-color: var(--accent-cyan);
+  background: rgba(0, 240, 255, 0.08);
+  box-shadow: 0 0 12px rgba(0, 240, 255, 0.1);
+}
+
+.demo-example-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.demo-example-title {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.demo-example-desc {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.demo-code-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.demo-code-header h4 {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+/* Terminal */
+.demo-right {
+  position: sticky;
+  top: calc(var(--nav-height) + 1.5rem);
+}
+
+.demo-terminal {
+  background: #0a0a18;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  overflow: hidden;
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+}
+
+.demo-terminal-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 1rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.terminal-dots {
+  display: flex;
+  gap: 6px;
+}
+
+.terminal-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.dot-red { background: #ff5f56; }
+.dot-yellow { background: #ffbd2e; }
+.dot-green { background: #27c93f; }
+
+.terminal-title {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  flex: 1;
+}
+
+.terminal-actions {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.terminal-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.terminal-btn:hover:not(:disabled) {
+  color: var(--accent-cyan);
+  border-color: var(--accent-cyan);
+  background: rgba(0, 240, 255, 0.08);
+}
+
+.terminal-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.terminal-body {
+  flex: 1;
+  padding: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  line-height: 1.7;
+  overflow-y: auto;
+  max-height: 520px;
+  min-height: 400px;
+}
+
+.terminal-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  min-height: 350px;
+  color: var(--text-muted);
+  gap: 0.75rem;
+  opacity: 0.5;
+}
+
+.terminal-placeholder p {
+  font-size: 0.85rem;
+}
+
+.terminal-line {
+  padding: 0.15rem 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.terminal-system {
+  color: var(--accent-cyan);
+  opacity: 0.8;
+}
+
+.terminal-user {
+  color: var(--accent-yellow);
+}
+
+.terminal-agent {
+  color: var(--accent-green);
+}
+
+.terminal-tool {
+  color: var(--accent-orange);
+}
+
+.terminal-thinking {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.terminal-cursor {
+  display: inline-block;
+  animation: blink 0.8s step-end infinite;
+  color: var(--accent-cyan);
+  font-size: 0.85rem;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+@media (max-width: 900px) {
+  .demo-layout {
+    grid-template-columns: 1fr;
+  }
+  .demo-right {
+    position: static;
+  }
+  .terminal-body {
+    max-height: 400px;
+    min-height: 300px;
+  }
+}

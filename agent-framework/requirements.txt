@@ -1,0 +1,8 @@
+# 🔥 AgentForge 依赖
+# 因为 AgentForge 主要使用 Python 标准库，
+# 所以目前不需要任何外部依赖！
+#
+# 未来可能会添加：
+#  - httpx (用于真实 API 调用)
+#  - pillow (用于图片处理)
+#  - pyyaml (配置文件支持)
